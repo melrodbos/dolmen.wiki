@@ -35,3 +35,6 @@ What problems? | Here is a picture of it?
 What would the landlord want to see and/or be able to do?
 - Maintenance request alerts.
 - Did the tenant pay? When were those payments made? How were those payments made?
+
+What would the tenant want to see and/or be able to do?
+- 
