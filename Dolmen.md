@@ -13,16 +13,26 @@
 
 Landlord | Tenant
 -------- | ------
-Late rent payment | Payment receipt
-Payment receipt | How do I make the payment? (by check, mail, xfer, credit card?
+Tenant makes late rent payments | Payment receipt
+Did I receive a payment for "x" property??  | How do I make the payment? (by check, mail, $transfer, credit card?
 Tenant violates the terms of the lease | Landlord will not make repairs
-Landlord enters premises w/o notice | Landlord withholds security deposit
-How do I respond or get a maintenance request? | How do I schedule a maintenance request?
+Landlord enters premises without notice | Landlord withholds security deposit
+
+* **What would landlord/tenant want to see in one place?**
+
+Landlord | Tenant 
+-------- | ------
+How do I respond to a maintenance request? | How do I schedule a maintenance request?
 - | How can I immediately reach to my landlord?
-
-
-
+History Log | History Log
+Payment Log | Payment Log
+What problems? | Here is a picture of it? 
 
 ##### How does my idea solve it?
 
-* My application 
+* My idea offers a common platform for landlord/ tenant communication:
+
+For the Landlord:
+
+- Maintenance request alerts
+- 
