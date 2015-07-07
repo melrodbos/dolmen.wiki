@@ -32,7 +32,6 @@ What problems? | Here is a picture of it?
 
 * My idea offers a common platform for landlord/ tenant communication:
 
-For the Landlord:
-
-- Maintenance request alerts
-- 
+What would the landlord want to see and/or be able to do?
+- Maintenance request alerts.
+- Did the tenant pay? When were those payments made? How were those payments made?
