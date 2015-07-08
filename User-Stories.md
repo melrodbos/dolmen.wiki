@@ -5,8 +5,8 @@
 - A tenant can make payments so that his/her rent is up to date.
 - A tenant can view his/her payment history so that he/she knows when was the payment made.
 - A tenant can click on a "button" so that he/she can schedule a maintenance request.
-- A tenant can view the request status so that ...
-- A tenant can change a maintenance request so that...
+- A tenant can view the request status so that he/she knows if there have been changes or if the request has been completed.
+- A tenant can edit a maintenance request so that he/she can add or remove information.
 - A tenant can delete a maintenance request so that...
 
 ### Landlord
@@ -16,4 +16,4 @@
 - A landlord can click on a button so that he/she can create accounts for their tenants.
 - A landlord can view the income properties payment history so that he knows who paid.
 - A landlord can view scheduled maintenance requests so that he can get to work!
-- A landlord can change the schedule maintenance requests status so that the tenant knows what is the request status.
+- A landlord can edit the schedule maintenance requests status so that the tenant knows what is the request status.
