@@ -23,10 +23,9 @@ Landlord enters premises without notice | Landlord withholds security deposit
 Landlord | Tenant 
 -------- | ------
 How do I respond to a maintenance request? | How do I schedule a maintenance request?
-- | How can I immediately reach to my landlord?
-History Log | History Log
+- | How can I immediately reach out to my landlord?
+Activity Log | Activity Log
 Payment Log | Payment Log
-What problems? | Here is a picture of it? 
 
 ##### How does my idea solve it?
 
