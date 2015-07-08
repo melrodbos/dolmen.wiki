@@ -7,7 +7,7 @@
 - A tenant can click on a "button" so that he/she can schedule a maintenance request.
 - A tenant can view the request status so that he/she knows if there have been changes or if the request has been completed.
 - A tenant can edit a maintenance request so that he/she can add or remove information.
-- A tenant can delete a maintenance request so that...
+
 
 ### Landlord
 
