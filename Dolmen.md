@@ -33,8 +33,39 @@ What problems? | Here is a picture of it?
 * My idea offers a common platform for landlord/ tenant communication:
 
 What would the landlord want to see and/or be able to do?
-- Maintenance request alerts.
-- Did the tenant pay? When were those payments made? How were those payments made?
+- Active properties:
+  - Rentals
+- Maintenance request:
+  - Alerts
+  - Request schedule
+  - Change request status
+  - Completion date
+- Payments:
+  - Date
+  - Amount
+  - How were those payments made? (CC, $xfer)
+- Lease Contract:
+  - Status
+  - Upcoming renewals
+- Messages:
+  - Instant messaging board
+- Calendar:
+  - Schedule property checkups
 
 What would the tenant want to see and/or be able to do?
-- 
+- Maintenance requests:
+  - Alerts
+  - Edit request
+  - Timeline/ history
+- Payments:
+  - Make payments
+  - Payment history
+  - Receipts
+- Lease Contract:
+  - Status
+  - Upcoming renewals
+- Messages:
+  - Instant messaging option?
+- Calendar:
+  - Alerts
+  - View scheduled property checkups
