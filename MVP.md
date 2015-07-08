@@ -1,0 +1,8 @@
+ - **Tenant view:**
+    - Submit maintenance requests
+    - View request status
+    - Make payments
+ - **Landlord view:**
+   - Request status
+   - Property list
+   - Payment status
