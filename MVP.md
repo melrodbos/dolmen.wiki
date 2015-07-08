@@ -1,8 +1,11 @@
  - **Tenant view:**
+    - Login
     - Submit maintenance requests
     - View request status
     - Make payments
  - **Landlord view:**
+   - Sign in
+   - Login
    - Request status
    - Property list
    - Payment status
