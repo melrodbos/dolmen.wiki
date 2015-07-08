@@ -30,9 +30,9 @@ What problems? | Here is a picture of it?
 
 ##### How does my idea solve it?
 
-* My idea offers a common platform for landlord/ tenant communication:
+* My idea offers a common platform for landlord/ tenant communication: No more paper, missed calls, lost emails or payments. 
 
-What would the landlord want to see and/or be able to do?
+**What would the landlord want to see and/or be able to do?**
 - Active properties:
   - Rentals
 - Maintenance request:
@@ -52,7 +52,7 @@ What would the landlord want to see and/or be able to do?
 - Calendar:
   - Schedule property checkups
 
-What would the tenant want to see and/or be able to do?
+**What would the tenant want to see and/or be able to do?**
 - Maintenance requests:
   - Alerts
   - Edit request
