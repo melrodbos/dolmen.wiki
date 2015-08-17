@@ -2,17 +2,12 @@
 ---
 "In product development, the minimum viable product (MVP) is the product with the highest return on investment versus risk." [Wikipedia Reference](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-- Must have:
-  - Tenant & Landlord connection: What do I want them to see first? Where do they converge? 
+ - **Landlord:**
 
- - **Tenant view:**
-    - Login
-    - Submit maintenance requests
-    - View request status
-    - Make payments
- - **Landlord view:**
-   - Sign in
+Temporary change of direction: Redefined MVP. Application is now geared towards independent property owners. They will be able to:
    - Login
-   - Request status
-   - Property list
-   - Payment status
+   - Submit Maintenance Requests
+   - Assign status
+   - View Maintenance Requests
+   - Change maintenance requests status
+   - Move requests from one panel to the other with status change.
