@@ -4,10 +4,16 @@
 
  - **Landlord:**
 
-Temporary change of direction: Redefined MVP. Application is now geared towards independent property owners. They will be able to:
-   - Login
+## MVP
+Temporary change of direction: Redefined MVP. Application is now geared towards independent property owners only. They will be able to:
+   - Login (Successfully)
    - Submit Maintenance Requests
    - Assign status
    - View Maintenance Requests
    - Change maintenance requests status
    - Move requests from one panel to the other with status change.
+
+Stretch goals:
+   - Edit on click
+   - Save changes
+   - Archive requests
